@@ -1,12 +1,12 @@
 {
-    "version": "0.23.5",
+    "version": "0.23.6",
     "description": "A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron)",
     "homepage": "https://github.com/sorrycc/Mayoi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sorrycc/Mayoi/releases/download/v0.23.5/mayoi-0.23.5-windows-amd64.tar.gz",
-            "hash": "970a45cac90446939937bab0133e1c67de10bf7be4fc1695b3fb2f0ddf946f20"
+            "url": "https://github.com/sorrycc/Mayoi/releases/download/v0.23.6/mayoi-0.23.6-windows-amd64.tar.gz",
+            "hash": "c8cf31abfe7b2d86c68d4bf4f301a5f6ba627cc0f2e46e49aa8efdd362dc16f4"
         }
     },
     "bin": "Mayoi.exe",
