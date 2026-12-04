@@ -1,15 +1,15 @@
 {
-    "version": "2.9.3",
+    "version": "2.9.4",
     "description": "A Markdown editor with live preview, tables, diagrams, and math support",
     "homepage": "https://github.com/sftwrdotdev/Markpad",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sftwrdotdev/Markpad/releases/download/v2.9.3/Markpad_2.9.3_x64.exe",
-            "hash": "069b4491d462896db333d33361aca042d4d0781188745cd7c8c9483f2c4ccad3",
+            "url": "https://github.com/sftwrdotdev/Markpad/releases/download/v2.9.4/Markpad_2.9.4_x64.exe",
+            "hash": "7d442a1cc17ca58ce9e5d6656117843624ccea9713c3f030ca9a7c37174f4ab6",
             "shortcuts": [
                 [
-                    "Markpad_2.9.3_x64.exe",
+                    "Markpad_2.9.4_x64.exe",
                     "Markpad"
                 ]
             ]
