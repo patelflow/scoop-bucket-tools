@@ -1,12 +1,12 @@
 {
-    "version": "0.7.8",
+    "version": "0.8.0",
     "description": "Shazao（沙枣） Windows 上的所见即所得 Markdown 编辑器",
     "homepage": "https://github.com/yakoye/Shazao-markdown",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.7.8/Shazao-v0.7.8-win64.zip",
-            "hash": "ae7d2823cca1c44a455b85dab9db4ec52e92fe7cf3e750a1a1c8734d5d25776f"
+            "url": "https://github.com/yakoye/Shazao-markdown/releases/download/v0.8.0/Shazao-v0.8.0-win64.zip",
+            "hash": "ab1367a1bcbae7a254a4f9ba43ffa6e206fdb3da6969f16754e0754d3e7295e9"
         }
     },
     "bin": "Shazao-markdown.exe",
